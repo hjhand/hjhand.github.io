@@ -14,6 +14,12 @@ export default defineSiteConfig({
     link: 'https://hjhand.github.io/',
   },
   description: '让我们摆脱大数据',
+
+  // 站点级 SEO 默认值：页面有自身 ogImage/正文图时优先生效，这里作为兜底分享图
+  seo: {
+    ogImage: '/images/avatar.jpg',
+    pagination: 'noindex',
+  },
   social: [
     {
       name: 'RSS',
@@ -29,8 +35,10 @@ export default defineSiteConfig({
     },
   ],
 
+  // 站内本地搜索（MiniSearch），主题导航栏会出现搜索入口
   search: {
-    enable: false,
+    enable: true,
+    provider: 'local',
   },
 
   // 开启文章与页面评论区（实际评论系统由 components/YunComment.vue 提供）

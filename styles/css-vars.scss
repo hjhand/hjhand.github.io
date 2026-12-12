@@ -1,1 +1,25 @@
-// you can custom css vars here
+// 自定义 CSS 变量（覆盖 valaxy / valaxy-theme-yun 默认值）
+// 主青蓝色系由 valaxy.config.ts 的 themeConfig.colors.primary 注入 $c-primary，
+// 这里只补充主题未直接暴露、但值得统一的几个观感变量。
+
+:root {
+  // 首页横幅名字渐变：从正文色过渡到主色，替换默认的「黑」硬收尾
+  --yun-home-hero-name-background: linear-gradient(120deg, var(--va-c-text) 20%, #0f766e 100%);
+
+  // 卡片圆角与阴影更柔和统一
+  --va-card-border-radius: 0.9rem;
+  --yun-card-shadow: 0 1px 2px rgb(15 118 110 / 0.04), 0 8px 28px -14px rgb(15 118 110 / 0.18);
+  --yun-card-hover-shadow: 0 12px 32px -10px rgb(15 118 110 / 0.22);
+
+  // 分隔线更轻盈
+  --yun-hr-color: color-mix(in srgb, var(--va-c-text) 12%, transparent);
+
+  // 网格背景色调成青蓝，配合主色
+  --yun-grid-highlight-color: rgb(15 118 110 / 0.18);
+  --yun-grid-highlight-radius: 260px;
+}
+
+html.dark {
+  --yun-home-hero-name-background: linear-gradient(120deg, var(--va-c-link) 20%, #5eead4 100%);
+  --yun-grid-highlight-color: color-mix(in srgb, var(--va-c-link) 30%, transparent);
+}

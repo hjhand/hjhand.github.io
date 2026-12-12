@@ -2,6 +2,8 @@
 title: Markdown 语法完整示例[AI出品教程]
 date: 2026-12-12
 updated: 2026-12-12
+# 脚手架示例文：本地 dev 可查阅，生产构建不发布
+draft: true
 categories:
   - 建站记录
 tags:

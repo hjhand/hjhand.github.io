@@ -21,6 +21,11 @@ export default defineValaxyConfig<UserThemeConfig>({
   // mcp: true,
 
   themeConfig: {
+    // 主题主色：沉静的青蓝，呼应头像/水月意象；同时驱动导航、链接、高亮等派生色
+    colors: {
+      primary: '#0f766e',
+    },
+
     banner: {
       enable: true,
       title: '花锵鱼的小站',

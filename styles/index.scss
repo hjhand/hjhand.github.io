@@ -1,5 +1,105 @@
-// you can custom css here
+// 你的自定义样式（在主题样式之后加载，可安全覆盖）
 
+// 保留：首页「一言」支持 \n 换行
 .say-content {
   white-space: pre-line;
+}
+
+// —— 全局观感 ——
+html {
+  scroll-behavior: smooth;
+}
+
+// 文字选中态：主色浅底
+::selection {
+  background: rgb(15 118 110 / 0.22);
+}
+
+html.dark ::selection {
+  background: rgb(94 234 212 / 0.28);
+}
+
+// 细滚动条
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(15 118 110 / 0.35) transparent;
+}
+
+// —— 文章正文排版 ——
+.markdown-body {
+  // 中文正文更易读：略增行高与字间距
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+
+  p {
+    margin-block: 1rem;
+  }
+
+  // 链接：主色 + 轻微下划线偏移
+  a {
+    text-decoration-color: color-mix(in srgb, var(--va-c-link) 40%, transparent);
+    text-underline-offset: 0.18em;
+    transition: text-decoration-color 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      text-decoration-color: var(--va-c-link);
+    }
+  }
+
+  // 引用块：左侧主色竖条
+  blockquote {
+    border-left: 3px solid var(--va-c-link);
+    border-radius: 0 0.4rem 0.4rem 0;
+    background: color-mix(in srgb, var(--va-c-link) 5%, transparent);
+  }
+
+  // 代码块与行内代码圆润一点
+  pre {
+    border-radius: 0.7rem;
+  }
+
+  code {
+    border-radius: 0.3rem;
+  }
+
+  // 表格：斑马纹 + 圆角容器感
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 0.6rem;
+
+    th {
+      background: color-mix(in srgb, var(--va-c-link) 8%, transparent);
+    }
+
+    tbody tr:nth-child(even) {
+      background: color-mix(in srgb, var(--va-c-text) 2.5%, transparent);
+    }
+  }
+
+  // 图片：圆角 + 自适应，避免撑破布局
+  img {
+    border-radius: 0.5rem;
+    max-width: 100%;
+  }
+
+  // 标题上边距更从容
+  h2,
+  h3 {
+    margin-top: 1.8em;
+  }
+}
+
+// —— 文章卡片标题 hover 变主色 ——
+.yun-post-card-title,
+.post-card-title {
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  .yun-post-card-title,
+  .post-card-title {
+    color: var(--va-c-link);
+  }
 }

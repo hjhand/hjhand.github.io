@@ -1,7 +1,7 @@
 ---
 title: 友情链接
-keywords: 链接
-description: 示例友情链接
+keywords: 链接, 博客, 友链
+description: 花锵鱼的博客友情链接——一些喜欢的值得常看的独立博客。
 links:
   - url: https://mskclover.com/
     avatar: https://mskclover.com/favicon.ico
