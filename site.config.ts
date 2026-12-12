@@ -33,6 +33,11 @@ export default defineSiteConfig({
     enable: false,
   },
 
+  // 开启文章与页面评论区（实际评论系统由 components/YunComment.vue 提供）
+  comment: {
+    enable: true,
+  },
+
   // Tip and sponsor QR codes are off. Uncomment and replace the example to enable them.
   sponsor: {
     enable: false,

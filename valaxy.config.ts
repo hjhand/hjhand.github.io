@@ -4,6 +4,7 @@ import { defineValaxyConfig } from 'valaxy'
 // add icons what you will need
 const safelist = [
   'i-ri-home-line',
+  'i-ri-chat-3-line',
 ]
 
 /**
@@ -40,6 +41,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         url: '/links/',
         icon: 'i-ri-link',
         color: 'dodgerblue',
+      },
+      {
+        name: '留言板',
+        url: '/message/',
+        icon: 'i-ri-chat-3-line',
+        color: 'mediumvioletred',
       },
     ],
 
