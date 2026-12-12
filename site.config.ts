@@ -7,6 +7,7 @@ export default defineSiteConfig({
   lang: 'zh-CN',
   timezone: 'Asia/Shanghai',
   title: '花锵鱼的博客',
+  subtitle: '',
   author: {
     name: '花锵鱼',
     avatar: '/images/avatar.jpg',
