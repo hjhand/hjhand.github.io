@@ -7,8 +7,7 @@ categories:
 tags:
   - Valaxy
   - Markdown
-description: 一篇包含标题、强调、列表、图片、代码块、表格、摘要分界与 Vue 组件的示例文章。
-top: 2
+description: 用一篇可对照的示例，掌握 Valaxy 中常用的 Markdown 写法：标题、列表、代码、表格、图片、摘要分界与 Vue 组件。
 ---
 
 ## 标题与段落

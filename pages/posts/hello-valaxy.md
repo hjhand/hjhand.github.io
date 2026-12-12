@@ -7,7 +7,7 @@ categories:
 tags:
   - Valaxy
   - 笔记
-description: 记录我用 Valaxy 搭建博客的过程。
+description: 从刷短视频到搭建个人博客：记录我卸载手机社交应用，用 RSS、长文博客和 Obsidian 重新夺回注意力的过程。
 top: 1
 ---
 # 新朋友,你好

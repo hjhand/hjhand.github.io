@@ -25,6 +25,15 @@ export default defineValaxyConfig<UserThemeConfig>({
       title: '花锵鱼的小站',
     },
 
+    // 首页「一言」改为读取本地语录，不再请求 hitokoto
+    say: {
+      enable: true,
+      api: '/say.json',
+      hitokoto: {
+        enable: false,
+      },
+    },
+
     pages: [
       {
         name: '友情链接',
